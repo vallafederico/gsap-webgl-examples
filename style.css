@@ -1,3 +1,26 @@
+:root {
+  --grid-line: rgba(255, 255, 255, 0.08);
+  --box-border: rgba(255, 255, 255, 0.25);
+}
+
+/* subtle grid background */
+body {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.05) 2px,
+      transparent 2px
+    ),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 2px, transparent 2px),
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+  background-position: -2px -2px, -2px -2px, -1px -1px, -1px -1px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 * {
   margin: 0;
   padding: 0;
